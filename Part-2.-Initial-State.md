@@ -43,5 +43,5 @@ Go back to your Initial State account in your web browser. Click on the bucket y
 
 Now you're ready to start streaming real data!
 
-[<< Part 2: JavaScript and AWS Lambda](Part-2.-JavaScript-and-AWS-Lambda) - [Part 3: Setting up Lambda >>](Part-3.-Setting-up-Lambda)
+[<< Part 2: JavaScript and AWS Lambda](Part-2.-JavaScript-and-AWS-Lambda) - [Part 2: Setting up Lambda >>](Part-2.-Setting-up-Lambda)
 
