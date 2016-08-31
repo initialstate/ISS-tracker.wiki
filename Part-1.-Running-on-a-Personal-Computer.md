@@ -67,6 +67,6 @@ python ISS.py
 
 Now check Initial State to see if your data bucket was created! You can read more about customizing your dashboard [here](Part-3.-Customize-your-Dashboard).
 
->> Running on boot/in the background: If you want to run your script uninterrupted in the background, use ```nohup python ISS.py &```. If you want your script to run at boot on the Pi, run ```sudo crontab -e``` and place ```@reboot nohup /usr/bin/python /home/pi/ISS.py &``` at the bottom (change file path if yours is different).
+> Running on boot/in the background: If you want to run your script uninterrupted in the background, use ```nohup python ISS.py &```. If you want your script to run at boot on the Pi, run ```sudo crontab -e``` and place ```@reboot nohup /usr/bin/python /home/pi/ISS.py &``` at the bottom (change file path if yours is different).
 
 [<< Part 1: Initial State](Part-1.-Initial-State) - [Part 2: JavaScript and AWS Lambda >>](Part-2.-JavaScript-and-AWS-Lambda)
