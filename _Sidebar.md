@@ -8,4 +8,4 @@
     - [Initial State](Part-2.-Initial-State)
     - [Setting up Lambda](Part-3.-Setting-up-Lambda)
     - [Running the Function](Part-3.-Running-the-Function)
-- [**Part 4**: Customize your Dashboard](Part-4.-Customize-your-Dashboard)
+- [**Part 3**: Customize your Dashboard](Part-3.-Customize-your-Dashboard)
