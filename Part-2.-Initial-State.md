@@ -35,7 +35,7 @@ https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOU
 
 Paste your complete URL to the address bar of your browser and hit enter to send the event, "off", to the stream, "MyStream", in your new bucket.
 
-###Step 6: Profit
+###Step 4: Profit
 
 Go back to your Initial State account in your web browser. Click on the bucket you created and then click on the Tiles icon to view the test data in dashboard form.
 
