@@ -1,6 +1,6 @@
 [![IMAGE ALT TEXT HERE](https://github.com/InitialState/wunderground-sensehat/wiki/img/Install the ISStreamer.png)](https://youtu.be/7tCEkx1xaP8)
 
-We want to stream the International Space Station's location to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device. If you're using Python, the video above summarizes getting started with Initial State.
+We want to stream the International Space Station's location to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device.
 
 ###Step 1: Register for Initial State Account
 Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
@@ -81,6 +81,6 @@ You will want to step through the Waves tutorial to familiarize yourself with ho
 
 ![Example Stream Screenshot](https://github.com/InitialState/beerfridge/wiki/img/example-stream-tiles.png)
 
-You are now ready to start streaming real data from your Pi!
+You are now ready to start streaming real data from your Pi or laptop!
 
 [<< Part 2: Scanning for Devices](Part-2.-Scanning-for-Devices) - [Part 2: The Code >>](Part-2.-The-Code)
