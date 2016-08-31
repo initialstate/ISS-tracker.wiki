@@ -24,10 +24,14 @@ You can stream to your new bucket using simple URL parameters.
 Click on the "settings" link under your new bucket in the bucket shelf.  This will bring up the screen above.  Copy the text in the API Endpoint section and paste it in your favorite text editor.  We will use this to build a URL that we can use to send data into our bucket.
 
 In my example bucket, the text that I copied looks like:
-```https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY```
+```
+https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY
+```
 
 Your URL will have your accessKey and bucketKey. We need to add a stream name and value to the URL parameters to complete the URL. Add "&MyStream=off" to your URL (don't copy mine):
-```https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY&MyStream=off```
+```
+https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY&MyStream=off
+```
 
 Paste your complete URL to the address bar of your browser and hit enter to send the event, "off", to the stream, "MyStream", in your new bucket.
 
