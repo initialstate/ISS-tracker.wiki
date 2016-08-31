@@ -24,12 +24,20 @@ You can stream to your new bucket using simple URL parameters.
 Click on the "settings" link under your new bucket in the bucket shelf.  This will bring up the screen above.  Copy the text in the API Endpoint section and paste it in your favorite text editor.  We will use this to build a URL that we can use to send data into our bucket.
 
 In my example bucket, the text that I copied looks like:
-https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY
+```https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY```
 
 Your URL will have your accessKey and bucketKey. We need to add a stream name and value to the URL parameters to complete the URL. Add "&MyStream=off" to your URL (don't copy mine):
-https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY**&MyStream=off**
+```https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOURBUCKETKEY&MyStream=off```
 
 Paste your complete URL to the address bar of your browser and hit enter to send the event, "off", to the stream, "MyStream", in your new bucket.
 
+###Step 6: Profit
+
+Go back to your Initial State account in your web browser. Click on the bucket you created and then click on the Tiles icon to view the test data in dashboard form.
+
 ![dashboard](https://initialstate.uservoice.com/assets/96402621/Screen%20Shot%202016-02-17%20at%2010.06.58%20AM.png)
+
+Now you're ready to start streaming real data!
+
+[<< Part 2: JavaScript and AWS Lambda](Part-2.-JavaScript-and-AWS-Lambda) - [Part 3: Setting up Lambda >>](Part-3.-Setting-up-Lambda)
 
