@@ -12,7 +12,7 @@ Our natural reaction to discovering this? Visualizing it, of course! We go over 
 ```
 Project level: Beginner
 Approximate time to complete with a Pi: 30 minutes
-Approximate time to complete in Lambda: An hour
+Approximate time to complete in Lambda: 1 hour
 ```
 
 **In this step-by-step tutorial, you will:**
