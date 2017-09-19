@@ -1,9 +1,9 @@
 We want to stream the International Space Station's location to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device.
 
-###Step 1: Register for Initial State Account
+### Step 1: Register for Initial State Account
 Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
 
-###Step 2: Create a Bucket
+### Step 2: Create a Bucket
 The Bucket Shelf is where you can select grouped event data. Each bucket represents an uploaded file, shared bucket, or unique bucket_key. Click on the gray lines in the top left corner of the Initial State home page to open the Bucket Shelf. We are going to create a bucket and test sending data to it.
 
 ![newbucket](https://initialstate.uservoice.com/assets/96615096/TriggerSetup1.png)
@@ -16,7 +16,7 @@ Name the new bucket (e.g. Trigger Test).  You can optionally configure the bucke
 
 Click the "Create" button at the bottom and the new bucket should be listed at the top of your shelf.
 
-###Step 3: Stream to your new Bucket
+### Step 3: Stream to your new Bucket
 You can stream to your new bucket using simple URL parameters.
 
 ![urlstream](https://initialstate.uservoice.com/assets/96615150/TriggerSetup3.png)
@@ -35,7 +35,7 @@ https://groker.initialstate.com/api/events?accessKey=YOURACCESSKEY&bucketKey=YOU
 
 Paste your complete URL to the address bar of your browser and hit enter to send the event, "off", to the stream, "MyStream", in your new bucket.
 
-###Step 4: Profit
+### Step 4: Profit
 
 Go back to your Initial State account in your web browser. Click on the bucket you created and then click on the Tiles icon to view the test data in dashboard form.
 
