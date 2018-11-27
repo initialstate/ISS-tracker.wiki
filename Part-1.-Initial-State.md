@@ -3,7 +3,7 @@
 We want to stream the International Space Station's location to a cloud service and have that service turn our data into a nice dashboard that we can access from our laptop or mobile device.
 
 ### Step 1: Register for Initial State Account
-Go to [https://app.initialstate.com/#/register/](https://app.initialstate.com/#/register/) and create a new account.
+Go to [https://api.init.st/auth/#/register/](https://api.init.st/auth/#/register/?utm_source=github&utm_medium=article&utm_campaign=%5BS%5D%20-%20%5BTut%5D%20-%20ISS%20Tracker%20-%20%5BSU%5D%20-%20sign%20up) and create a new account.
 
 ### Step 2: Install the ISStreamer
 Install the Initial State Python module onto your computer or Raspberry Pi:
