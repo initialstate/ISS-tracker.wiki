@@ -155,7 +155,7 @@ Once the "Test" button has returned to it's blue color, you'll know that the fun
 
 <img src="https://cloud.githubusercontent.com/assets/10930201/18143828/6364615a-6f89-11e6-8f32-c16ceab1c243.png">
 
-That means our test worked! Now we just have to check Initial State. Head over to the Initial State app and [create a bucket](http://support.initialstate.com/knowledgebase/articles/842136-creating-a-data-bucket) like you did earlier - only this time **_change your bucket key to match the one in our script by checking the "Configure Endpoint Keys" box_**. If you didn't change the script, it should be "isslambda". I also named my bucket "🛰ISS Lambda" because the satellite emoji is cool.
+That means our test worked! Now we just have to check Initial State. Head over to the Initial State app and create a bucket like you did earlier - only this time **_change your bucket key to match the one in our script by checking the "Configure Endpoint Keys" box_**. If you didn't change the script, it should be "isslambda". I also named my bucket "🛰ISS Lambda" because the satellite emoji is cool.
 
 After a few seconds you should see two tiles pop up in your new bucket - ":globe_with_meridians:Current Location" and ":alien:How many people are in space?".
 
